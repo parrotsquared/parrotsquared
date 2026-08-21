@@ -11,4 +11,4 @@
 
 <p align="center"><img width="25" src="https://i.postimg.cc/Sxt18pN8/gay-mlm-20px-6-stripes.png" alt="gay flag"><img width="25" src="https://i.postimg.cc/c4z0k6GD/aroace-5-stripes-20-px.png" alt="aroace flag">
 
-## <p align="center">[ATABOOK HERE](https://parrotsquared.atabook.org/?page=1)
+## <p align="center">[ATABOOK HERE](https://parrotsquared.atabook.org)
